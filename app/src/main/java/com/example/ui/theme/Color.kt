@@ -1,0 +1,42 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light palette — Warm Cream philosophical journal
+val WarmCream = Color(0xFFF6F2EA)
+val WarmParchment = Color(0xFFFBF8F3)
+val SoftLinen = Color(0xFFECE6DA)
+val DeepLinen = Color(0xFFE3DCCD)
+val DeepCharcoalInk = Color(0xFF1D201E)
+val MutedInk = Color(0xFF565B56)
+val ForestGreen = Color(0xFF2F4A3C)
+val ForestGreenContainer = Color(0xFFDCE6DF)
+val OnForestGreenContainer = Color(0xFF182A20)
+val EarthyBronze = Color(0xFF7B6652)
+val EarthyBronzeContainer = Color(0xFFEDE3D6)
+val OnEarthyBronzeContainer = Color(0xFF34271B)
+val StoneGrey = Color(0xFF5C635E)
+val StoneGreyContainer = Color(0xFFE2E4E0)
+val LightOutline = Color(0xFFCFC8BA)
+val LightHairline = Color(0xFFE0D9CC)
+val MutedCrimson = Color(0xFF8C3E37)
+
+// Dark palette — Deep Charcoal contemplative study
+val DeepCharcoal = Color(0xFF161917)
+val CharcoalSurface = Color(0xFF1D211E)
+val CharcoalElevated = Color(0xFF242A26)
+val CharcoalVariant = Color(0xFF2B322D)
+val CreamInk = Color(0xFFEFEAE0)
+val SoftGreyInk = Color(0xFFB6B1A6)
+val SageForest = Color(0xFF8FB09C)
+val OnSageForest = Color(0xFF132219)
+val SageForestContainer = Color(0xFF26382E)
+val OnSageForestContainer = Color(0xFFD4E4DA)
+val WarmSand = Color(0xFFC8B898)
+val OnWarmSand = Color(0xFF2C2318)
+val WarmSandContainer = Color(0xFF3E352A)
+val OnWarmSandContainer = Color(0xFFEFE3CE)
+val DarkStone = Color(0xFF9AA49D)
+val DarkOutline = Color(0xFF474E49)
+val DarkHairline = Color(0xFF2F3631)
+val SoftTerracotta = Color(0xFFD28E85)

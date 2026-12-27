@@ -1,0 +1,152 @@
+<resources>
+    <string name="app_name">STOIC</string>
+    <string name="app_tagline">Less consumption. More contemplation. More action.</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_wisdom">My Wisdom</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Today -->
+    <string name="section_the_principle">THE PRINCIPLE</string>
+    <string name="section_life_in_practice">LIFE IN PRACTICE</string>
+    <string name="section_stoic_response">THE STOIC RESPONSE</string>
+    <string name="section_take_it_forward">TAKE IT FORWARD</string>
+    <string name="section_reflection_question">ACTION QUESTION</string>
+    <string name="section_personal_thought">PERSONAL THOUGHT</string>
+    <string name="action_listen">Listen</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_save_lesson">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_save_principle">Save Principle</string>
+    <string name="action_mark_complete">Mark Complete</string>
+    <string name="action_completed">Completed</string>
+    <string name="action_mark_revisit">Revisit Later</string>
+    <string name="action_save_thought">Record Thought</string>
+    <string name="action_read_deeper">Deeper Reflection</string>
+    <string name="hint_personal_thought">Write a brief, honest observation for today…</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="library_subtitle">366 daily contemplations across three disciplines</string>
+    <string name="library_search_hint">Search day, title, or philosopher…</string>
+    <string name="filter_all">All</string>
+
+    <!-- My Wisdom -->
+    <string name="wisdom_title">My Wisdom</string>
+    <string name="wisdom_subtitle">Your personal commonplace book</string>
+    <string name="tab_saved_lessons">Lessons</string>
+    <string name="tab_principles">Principles</string>
+    <string name="tab_thoughts">Thoughts</string>
+    <string name="tab_revisit">Revisit</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progress</string>
+    <string name="progress_subtitle">Quiet consistency over intensity</string>
+    <string name="metric_completed">Completed</string>
+    <string name="metric_revisited">Revisited</string>
+    <string name="metric_thoughts">Thoughts</string>
+    <string name="range_week">Week</string>
+    <string name="range_month">Month</string>
+    <string name="range_year">Year</string>
+    <string name="label_consistency">Consistency</string>
+    <string name="label_history">Learning History</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Personalize your daily practice</string>
+    <string name="settings_identity">Identity &amp; Narration</string>
+    <string name="settings_preferred_name">Preferred name</string>
+    <string name="settings_narration_enabled">Personalized narration</string>
+    <string name="settings_audio">Audio Preferences</string>
+    <string name="settings_playback_speed">Playback speed</string>
+    <string name="settings_voice_profile">Narration voice</string>
+    <string name="settings_schedules">Daily Schedules</string>
+    <string name="settings_morning_ritual">Morning contemplation</string>
+    <string name="settings_evening_review">Evening review</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Warm Cream</string>
+    <string name="settings_theme_dark">Deep Charcoal</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_privacy">Privacy</string>
+
+    <!-- Audio Player -->
+    <string name="audio_play_desc">Play audio lesson</string>
+    <string name="audio_pause_desc">Pause audio lesson</string>
+    <string name="audio_close_desc">Dismiss audio player</string>
+
+    <!-- Stage 2: Onboarding -->
+    <string name="onboarding_title">How should we address you?</string>
+    <string name="onboarding_subtitle">Your name stays on this device and is used sparingly in greetings and optional narration.</string>
+    <string name="onboarding_name_label">Preferred name (optional)</string>
+    <string name="onboarding_name_placeholder">Leave blank to continue anonymously</string>
+    <string name="onboarding_narration_toggle">Use my name in daily narration</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_skip">Skip for now</string>
+
+    <!-- Stage 2: Evening Examination -->
+    <string name="evening_exam_title">Evening examination</string>
+    <string name="evening_exam_subtitle">A brief, honest review of the day—without judgment.</string>
+    <string name="evening_exam_well_label">One thing I handled well</string>
+    <string name="evening_exam_wisely_label">One situation to approach more wisely</string>
+    <string name="evening_exam_principle_label">One principle to carry forward</string>
+    <string name="evening_exam_save">Save examination</string>
+    <string name="evening_exam_saved">Evening examination saved locally.</string>
+    <string name="evening_exam_cta">Evening examination</string>
+    <string name="evening_exam_cta_sub">Review today in three quiet lines</string>
+    <string name="wisdom_section_reflections">Evening examinations</string>
+
+    <!-- Stage 2: Understand Deeper (AI) -->
+    <string name="deeper_section_simple">Simple explanation</string>
+    <string name="deeper_section_example">A realistic example</string>
+    <string name="deeper_section_context">Philosophical context</string>
+    <string name="deeper_section_application">Practical application</string>
+    <string name="deeper_generate_button">Understand Deeper</string>
+    <string name="deeper_regenerate_button">Refresh explanation</string>
+    <string name="deeper_loading">Preparing a concise reflection…</string>
+    <string name="deeper_offline_hint">Connect to the internet to generate a deeper explanation. Saved explanations stay available offline.</string>
+    <string name="deeper_error_fallback">Could not generate a deeper explanation right now. Please check your connection and try again.</string>
+
+    <!-- Stage 2: Voice-only Audio Narration -->
+    <string name="audio_voice_only_label">Voice only • 60–90s</string>
+    <string name="audio_synthesizing">Preparing narration…</string>
+    <string name="audio_cached_offline">Saved on device for offline listening</string>
+    <string name="audio_device_voice">Device voice fallback</string>
+    <string name="audio_cloud_voice">Gemini voice narration</string>
+    <string name="audio_offline_error">Cloud narration requires an internet connection. Try again when online or enable device voice fallback in Settings.</string>
+    <string name="audio_error_generic">Narration could not start. Please try again.</string>
+    <string name="audio_rewind_15">Back 15 seconds</string>
+    <string name="audio_forward_15">Forward 15 seconds</string>
+    <string name="audio_resume_label">Resume from %1$s</string>
+    <string name="audio_speed_label">Speed %1$sx</string>
+    <string name="settings_prefer_device_voice">Prefer device voice fallback offline</string>
+    <string name="settings_prefer_device_voice_sub">Uses built-in Android Text-to-Speech when cloud audio is unavailable or uncached</string>
+    <string name="settings_clear_audio_cache">Clear cached narration</string>
+    <string name="settings_audio_cache_cleared">Cached narration files removed.</string>
+
+    <!-- Stage 2: Continue Where You Left Off -->
+    <string name="continue_card_title">Continue where you left off</string>
+    <string name="continue_card_day">Day %1$d — %2$s</string>
+    <string name="continue_card_resume_audio">Resume listening • Day %1$d</string>
+    <string name="progress_listening_sessions">Listening sessions</string>
+    <string name="progress_listening_minutes">Minutes listened</string>
+    <string name="progress_evening_reviews">Evening reviews</string>
+
+    <!-- Stage 2: Reminders & Notifications -->
+    <string name="notification_channel_morning">Morning Lesson</string>
+    <string name="notification_channel_morning_desc">Optional daily morning reminder with the day\'s lesson title</string>
+    <string name="notification_channel_evening">Evening Examination</string>
+    <string name="notification_channel_evening_desc">Optional evening reminder to pause and review your day</string>
+    <string name="notification_action_listen">Listen</string>
+    <string name="notification_evening_title">Evening examination</string>
+    <string name="notification_evening_body">Take two quiet minutes to review what went well and what to carry forward.</string>
+    <string name="notification_morning_label">Day %1$d • Today\'s lesson</string>
+    <string name="settings_notification_rationale">Allow notifications so STOIC can send your optional morning lesson and evening examination reminders.</string>
+    <string name="settings_notifications_denied">Notification permission is off. Enable it in system settings to receive reminders.</string>
+    <string name="settings_morning_reminder_sub">Shows the daily lesson title with quick listen access</string>
+    <string name="settings_evening_reminder_sub">Independent prompt for your optional evening review</string>
+    <string name="settings_privacy_local_desc">All thoughts, saved lessons, and evening examinations remain strictly on this device. Network is used only on demand for deeper explanations and cloud narration.</string>
+</resources>

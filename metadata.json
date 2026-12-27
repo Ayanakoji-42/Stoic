@@ -1,0 +1,6 @@
+{
+  "name": "STOIC",
+  "description": "A minimalist practical philosophy journal inspired by Stoic wisdom and Aristotelian character development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

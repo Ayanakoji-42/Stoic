@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist Stoic Porch (Stoa) / Inner Citadel Arch inside safe 66dp zone -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.9"
+        android:scaleY="0.9">
+        <!-- Outer subtle framing ring -->
+        <path
+            android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z"
+            android:fillColor="@android:color/transparent"
+            android:strokeColor="#3DF4EFE6"
+            android:strokeWidth="1.5" />
+        <!-- Pediment / lintel beam -->
+        <path
+            android:pathData="M34,37 L74,37"
+            android:strokeColor="#FFF4EFE6"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round" />
+        <!-- Left & right Doric columns -->
+        <path
+            android:pathData="M41,42 L41,69"
+            android:strokeColor="#FFF4EFE6"
+            android:strokeWidth="3.4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M54,42 L54,69"
+            android:strokeColor="#FFC8B898"
+            android:strokeWidth="3.4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M67,42 L67,69"
+            android:strokeColor="#FFF4EFE6"
+            android:strokeWidth="3.4"
+            android:strokeLineCap="round" />
+        <!-- Foundation plinth -->
+        <path
+            android:pathData="M33,73 L75,73"
+            android:strokeColor="#FFF4EFE6"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M37,77.5 L71,77.5"
+            android:strokeColor="#88F4EFE6"
+            android:strokeWidth="1.6"
+            android:strokeLineCap="round" />
+        <!-- Tiny center keystone dot -->
+        <path
+            android:pathData="M54,30.5 A2.2,2.2 0 1,1 53.99,30.5 Z"
+            android:fillColor="#FFC8B898" />
+    </group>
+</vector>
